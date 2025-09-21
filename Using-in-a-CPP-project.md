@@ -61,5 +61,5 @@ s = cfg["hello"];
 Also, since `array_t` and `map_t` have an implicit conversion operator each, you can do:
 ```cpp
 const value_array& arr = cfg["arr"];
-const value_map&   map = cfg["map"];
+const   value_map& map = cfg["map"];
 ```
