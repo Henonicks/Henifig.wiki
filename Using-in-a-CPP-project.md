@@ -13,7 +13,8 @@ henifig::config_t hfg_post_init;
 hfg_post_init.open("path/to/henifig.hfg");
 // Same thing as above
 
-const std::string s = " /decl\\ \n"
+// Note: this is C++ so backslashes, quotes and endlines need to be escaped.
+const std::string s = " /decl\\ \n "
                       " /hello\\ | \"hi\" ";
 henifig::config_t cfg_by_content;
 cfg_by_content << s;
