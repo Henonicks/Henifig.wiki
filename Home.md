@@ -1,5 +1,3 @@
-# Henifig
-
 This is a C++ library which interprets a given file in this format:
 
 ```hfg
