@@ -58,3 +58,8 @@ const std::string& s = cfg["hello"];
 s = cfg["hello"];
 // Error: ambiguous call. Resolved by calling .get().
 ```
+Also, since `array_t` and `map_t` have an implicit conversion operator each, you can do:
+```cpp
+const value_array& arr = cfg["arr"];
+const value_map&   map = cfg["map"];
+```
