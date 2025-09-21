@@ -1,5 +1,5 @@
-You might want to convert a henifig file to a json one for reasons I shouldn't and
-don't care about. Fear not! A simple member function inside `henifig::config_t`
+You might want to convert a henifig file to a json one for reasons I shouldn't, nor
+do I care about. Fear not! A simple member function inside `henifig::config_t`
 can, and will help you achieve your goal:
 ```cpp
 #include "henifig/json.hpp"
