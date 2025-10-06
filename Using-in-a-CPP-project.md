@@ -25,7 +25,7 @@ cfg_by_ifstream << hfg;
 ```
 In the future, I'll refer to a `henifig::config_t` object by `cfg`.
 
-This library introduces a few other types: `value_t`, an `value_variant` wrapper
+This library introduces a few other types: `value_t`, a `value_variant` wrapper
 where the wrapped is an alias:
 ```cpp
 using value_variant = std::variant
