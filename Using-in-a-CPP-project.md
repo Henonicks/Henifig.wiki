@@ -49,7 +49,7 @@ henifig::process_logger::set_enabled(true);
 ```
 Now you're ready to use the values. Here's how to access them:
 ```cpp
-// Implicitly define the type you want to get
+// Explicitly define the type you want to get
 const auto& var = cfg["hello"].get < <type> >();
 // You can't edit anything in cfg so might as well make var a const ref
 
