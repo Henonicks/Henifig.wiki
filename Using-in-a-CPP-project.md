@@ -10,7 +10,7 @@ henifig::config_t cfg_by_filename("path/to/henifig.hfg");
    its path will be given to you in the exception. */
 
 henifig::config_t cfg_post_init;
-hfg_post_init.open("path/to/henifig.hfg");
+cfg_post_init.open("path/to/henifig.hfg");
 // Same thing as above
 
 // Note: this is C++ so backslashes, quotes and endlines need to be escaped.
