@@ -22,9 +22,9 @@ This is a C++ library which interprets a given file in this format:
 
 
 # Array:
-/arr["Try", 2, "erase", {$"the" | "face"}, [8, .67], false]\
+/arr["Try", 2, "erase", {$"the" | "face"}, [8, .34], false]\
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-# Treated as `0.67`.
+# Treated as `0.34`.
 
 # Map (name-keyed array):
 /map{$"if there's" | "so much", $"love", $"in this place" | {$"well then" | "why?!"},
